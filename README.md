@@ -7,11 +7,13 @@ Aapke Facebook page **M ZAIN MARBLES** ke liye upload-ready **9:16 vertical HD R
 ## Direct Download Links (1-Tap)
 
 - **Full HD Master Reel (10.5 MB — Best Quality):**
-  [Download m_zain_marbles_viral_reel.mp4](https://github.com/mzainmarbles-sudo/m-zain-marbles-reels/releases/download/v1.0/m_zain_marbles_viral_reel.mp4)
+  - Direct Download: [m_zain_marbles_viral_reel.mp4](https://raw.githubusercontent.com/mzainmarbles-sudo/m-zain-marbles-reels/main/m_zain_marbles_viral_reel.mp4)
+  - GitHub Page: [Open on GitHub](https://github.com/mzainmarbles-sudo/m-zain-marbles-reels/blob/main/m_zain_marbles_viral_reel.mp4)
 - **Fast Mobile HD Reel (2.9 MB — Phone ke liye fast download, 1080×1920):**
-  [Download m_zain_marbles_reel_fast.mp4](https://github.com/mzainmarbles-sudo/m-zain-marbles-reels/releases/download/v1.0/m_zain_marbles_reel_fast.mp4)
-- **Custom Before/After Cover Thumbnail (JPG):**
-  [Download m_zain_marbles_cover.jpg](https://github.com/mzainmarbles-sudo/m-zain-marbles-reels/releases/download/v1.0/m_zain_marbles_cover.jpg)
+  - Direct Download: [m_zain_marbles_reel_fast.mp4](https://raw.githubusercontent.com/mzainmarbles-sudo/m-zain-marbles-reels/main/m_zain_marbles_reel_fast.mp4)
+  - GitHub Page: [Open on GitHub](https://github.com/mzainmarbles-sudo/m-zain-marbles-reels/blob/main/m_zain_marbles_reel_fast.mp4)
+- **Custom Before/After Cover Thumbnail (JPG, 391 KB):**
+  - Direct View/Save: [m_zain_marbles_cover.jpg](https://raw.githubusercontent.com/mzainmarbles-sudo/m-zain-marbles-reels/main/m_zain_marbles_cover.jpg)
 
 ![Storyboard Preview & Cover](./reel_storyboard_preview.jpg)
 
